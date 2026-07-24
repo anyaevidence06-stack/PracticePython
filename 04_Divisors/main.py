@@ -7,7 +7,7 @@ num = int(input("Enter a number:"))
 #create an empty list
 divisor = []
 #check for divisors and append the divisor to the list 
-for i in range(1, num):
+for i in range(1, num + 1):
     if num % i == 0:
         divisor.append(i)
 #print list
